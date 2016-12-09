@@ -14,7 +14,7 @@ This program is to create a twitter bot which can provide people with weather in
 - Clone the repository
 `git clone https://github.com/chinrw/WeatherBot.git`
 
-##How to use?
+##Usage
 - Get a twitter key and chat secret. Create an account on [Twitter](https://twitter.com/signup) and create an application on Twitter's [development page](https://dev.twitter.com/)
 - Get an account on [Weather Underground](https://www.wunderground.com/weather/api), and get an API key.
 - Create a key file with this format:
